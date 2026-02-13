@@ -1,0 +1,16 @@
+
+my_set = {1, 2, 3, 3, 4, 5, 5, 5}
+print("og set: ", my_set)
+
+my_set.add(7)
+print("updated set: ", my_set)
+
+set1 = my_set
+set2 = (2,444,66666)
+
+print(set1)
+print(set2)
+print("difference")
+print(set1.difference(set2))
+print("symmetric difference")
+print(set1.symmetric_difference(set2))
